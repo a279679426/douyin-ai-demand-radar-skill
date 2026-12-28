@@ -1,8 +1,14 @@
 # 抖音 AI 需求卡工作流
 
-**简体中文** · [English](README.en.md)
+**简体中文** · [English](README.en.md) · [项目详情](https://a279679426.github.io/douyin-ai-demand-radar-skill.html) · [图文教程](https://a279679426.github.io/guide-douyin-ai-demand-radar.html)
+
+## 一条抖音求购评论，够不够证明一群人愿意付费？
 
 把「有人提到这个问题」和「一群人愿意解决这个问题」分开记录，为每个判断保留证据、反证和下一步。
+
+一条评论只能说明一个人的意愿。把个人意愿和群体证据分开填写，再找有同类问题的独立用户。
+
+示例卡返回 OK。删除 group_evidence 字段，校验器报告 missing fields: group_evidence。它只检查格式。
 
 ## 验证一张需求卡
 

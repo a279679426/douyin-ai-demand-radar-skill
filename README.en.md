@@ -1,8 +1,14 @@
 # Douyin Demand Cards
 
-[简体中文](README.md) · **English**
+[简体中文](README.md) · **English** · [Project details](https://a279679426.github.io/en/douyin-ai-demand-radar-skill.html) · [Read the guide](https://a279679426.github.io/en/guide-douyin-ai-demand-radar.html)
+
+## How do I grade a single buyer signal separately from evidence of wider demand?
 
 Distinguish one person's problem from a recurring audience need. Record supporting observations, counterevidence and the next decision on each card.
+
+A single comment supports one person’s stated intent. Grade the wider evidence separately and look for independent users with the same problem.
+
+The sample passed. Removing group_evidence produced a missing-field error. This validates structure only.
 
 ## Validate a demand card
 
